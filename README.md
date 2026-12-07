@@ -25,3 +25,13 @@ An end-to-end supervised machine learning and DuckDB SQL analytics application b
 ├── tests/test_pipeline.py             # Automated data, model, and prediction tests
 ├── EDA_updated.ipynb                  # Exploratory analysis and outlier diagnostics
 └── requirements.txt                   # Pinned Python dependencies
+
+
+
+Run Locally
+
+git clone [https://github.com/dhanashri-kaisare/House_Price_Prediction.git](https://github.com/dhanashri-kaisare/House_Price_Prediction.git)
+cd House_Price_Prediction
+pip install -r requirements.txt
+python train_and_evaluate.py
+streamlit run app.py
