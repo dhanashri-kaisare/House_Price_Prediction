@@ -1,0 +1,26 @@
+{
+  "Baseline (Mean)": {
+    "cv_r2": -0.0003,
+    "holdout_r2": -0.0012,
+    "mae_lakhs": 52.39,
+    "rmse_lakhs": 82.0
+  },
+  "Linear Regression": {
+    "cv_r2": 0.8322,
+    "holdout_r2": 0.8554,
+    "mae_lakhs": 17.42,
+    "rmse_lakhs": 31.17
+  },
+  "Random Forest": {
+    "cv_r2": 0.7618,
+    "holdout_r2": 0.8623,
+    "mae_lakhs": 17.08,
+    "rmse_lakhs": 30.4
+  },
+  "Gradient Boosting": {
+    "cv_r2": 0.7729,
+    "holdout_r2": 0.8916,
+    "mae_lakhs": 16.58,
+    "rmse_lakhs": 26.98
+  }
+}
